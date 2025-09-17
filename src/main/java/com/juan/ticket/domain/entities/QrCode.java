@@ -1,4 +1,4 @@
-package com.juan.ticket.domain;
+package com.juan.ticket.domain.entities;
 
 import jakarta.persistence.*;
 import lombok.*;
